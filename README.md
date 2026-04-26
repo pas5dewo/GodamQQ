@@ -1,0 +1,2 @@
+# GodamQQ
+https://www.informasiterkini1.com/2025/12/dugaan-skandal-pelenyapan-dana.html?fbclid=IwdGRzaAPuziRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR4pBTl_anwOYDyzpFar0TV8yXmhZSfQdf883C-rfpkH0y7V6ou3bSRI5p8BBA_aem_Td9X6Zuj36aiWGkU1kvqGw&amp;m=1&amp;sfnsn=wiwspmo
